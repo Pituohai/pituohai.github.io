@@ -18,7 +18,7 @@ My research interests include AI for Neuroscience, digital health, biomedical ti
 
 🔥News
 ======
-- **2026.11**: Featured in the *Researcher in Focus* column of KU Leuven's [ConnectING Magazine](https://issuu.com/fiiwkuleuven/docs/connecting_32_international_-_november_2026) with the story *"Automatic Food Intake Monitoring in Free-Living Environments"*.
+- **2026.11**: Featured in the *Researcher in Focus* column of KU Leuven's [ConnectING Magazine](https://issuu.com/fiiwkuleuven/docs/connecting_32_international_-_november_2026) with the story *"Automatic Food Intake Monitoring in Free-Living Environments"* (Page-27).
 - **2026.10**: Invited to give a talk at [Human Understanding & Behavior Lab (HUB Lab)](https://hub-lab-1np.pages.dev/) Seminar (hosted by Prof. Po-Kai Yang), from National Yang Ming Chiao Tung University (NYCU).
 - **2026.09**: I joined the Adaptive Brain Lab, University of Cambridge.
 - **2026.09**: Our paper, titled *"IMU-based Pelvic Rotation Detection: A Novel Dataset, Benchmark Classifiers, and Sensor Placement Optimization"*, was selected as the **cover article** for the *IEEE Journal of Biomedical and Health Informatics* (Volume: 30, Issue: 9, September 2026).
